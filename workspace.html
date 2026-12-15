@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Margulan Baizhakyp builds full-stack systems, real-time backends, and data-driven software."
+    />
+    <title>Margulan Baizhakyp | Portfolio</title>
+    <link rel="icon" href="/favicon.svg" />
+    <meta name="theme-color" content="#f8f7f2" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body id="top">
+    <div class="flight">
+      <div class="landing">
+        <header>
+          <a class="brand" href="/" aria-label="Margulan Baizhakyp home"
+            >MB<span>.</span></a
+          >
+          <nav aria-label="Primary">
+            <a href="/">Home</a><a href="#about">About</a
+            ><a href="#projects">Projects</a><a href="#skills">Skills</a>
+          </nav>
+          <a class="contact" href="#contact"
+            >Get in touch <i data-lucide="arrow-up-right"></i
+          ></a>
+        </header>
+
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="copy">
+            <p class="role">Software Engineer</p>
+            <h1 id="hero-title">Margulan<br />Baizhakyp<span>.</span></h1>
+            <p class="lead">
+              I build real-time backends, data tools, and web apps that make
+              complex systems easier to use.
+            </p>
+            <div class="actions">
+              <a class="button primary" href="#tracker"
+                >View projects <i data-lucide="arrow-down-right"></i
+              ></a>
+              <a class="button" href="/assets/Margulan_Baizhakyp_Resume.pdf"
+                ><i data-lucide="file-text"></i> Résumé</a
+              >
+            </div>
+          </div>
+          <div class="workspace">
+            <div id="stage">
+              <img
+                src="/workspace.webp"
+                alt="A retro desktop computer with a smiling orange screen, keyboard and mouse"
+              />
+            </div>
+            <div class="controls" hidden>
+              <button
+                id="reset"
+                aria-label="Reset rotation"
+                title="Reset rotation"
+              >
+                <i data-lucide="rotate-ccw"></i>
+              </button>
+              <span>Drag to rotate</span>
+              <button id="display">
+                Switch screen <i data-lucide="monitor"></i>
+              </button>
+            </div>
+          </div>
+          <div class="rail">
+            <a href="#tracker"
+              ><i data-lucide="arrow-down"></i> Scroll to explore</a
+            >
+            <div class="socials">
+              <a href="https://github.com/mbaizhakyp" aria-label="GitHub"
+                >GitHub <i data-lucide="arrow-up-right"></i
+              ></a>
+              <a
+                href="https://www.linkedin.com/in/mbaizhakyp"
+                aria-label="LinkedIn"
+                >LinkedIn <i data-lucide="arrow-up-right"></i
+              ></a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+    <main>
+      <div id="tracker">
+        <section class="dispatch" aria-labelledby="tracker-title">
+          <div class="demo">
+            <div class="demo-head">
+              <p>
+                <i data-lucide="package"></i> Featured project &nbsp; / &nbsp;
+                01
+              </p>
+              <a href="https://github.com/mbaizhakyp/order-tracker"
+                >Source code <i data-lucide="arrow-up-right"></i
+              ></a>
+            </div>
+            <div class="demo-grid">
+              <div class="console">
+                <h2 id="tracker-title">Order Tracker<span>.</span></h2>
+                <p>
+                  Two shoppers try to claim the same order. Follow the events to
+                  see how only one gets it.
+                </p>
+                <div
+                  class="race"
+                  role="group"
+                  aria-label="Choose who claims first"
+                >
+                  First to claim <button aria-pressed="true">A</button
+                  ><button aria-pressed="false">B</button>
+                </div>
+                <div class="transport">
+                  <button id="run"></button
+                  ><button id="restart" aria-label="Reset simulation">
+                    <i data-lucide="rotate-ccw"></i>
+                  </button>
+                </div>
+                <div id="events" aria-label="Inspect a step"></div>
+              </div>
+              <div class="monitor">
+                <div class="status">
+                  <span>Dispatch simulation</span><b id="state"></b>
+                </div>
+                <div id="city"></div>
+                <div class="readout" aria-live="polite">
+                  <strong id="topic"></strong>
+                  <p id="detail"></p>
+                </div>
+              </div>
+            </div>
+            <div class="demo-foot">
+              <a href="#top">↑ Back to desktop</a
+              ><a href="#medicare">Medicare analysis ↓</a>
+            </div>
+          </div>
+        </section>
+        <section id="medicare" aria-labelledby="medicare-title">
+          <div class="demo">
+            <div class="demo-head">
+              <p>
+                <i data-lucide="scan-search"></i> Featured project &nbsp; /
+                &nbsp; 02
+              </p>
+              <a href="https://github.com/mbaizhakyp/medicare-fraud-detection"
+                >Source code <i data-lucide="arrow-up-right"></i
+              ></a>
+            </div>
+            <div class="demo-grid">
+              <div class="console">
+                <h2 id="medicare-title">
+                  Medicare Fraud Detection<span>.</span>
+                </h2>
+                <p>
+                  How many providers should an investigator review? Compare two
+                  ways to shortlist providers from 68,590 Medicare Part D
+                  billing records.
+                </p>
+                <div class="strategy" role="group" aria-label="Review strategy">
+                  <button aria-pressed="true">Top 100 scores</button>
+                  <button aria-pressed="false">F1 cutoff</button>
+                </div>
+                <p id="finding" aria-live="polite"></p>
+                <details>
+                  <summary>How the model was evaluated</summary>
+                  <p>
+                    XGBoost learned from billing data through 2022. In 2023, 20
+                    providers in Alabama, Georgia and Tennessee matched the OIG
+                    exclusion list. A match alone doesn’t establish fraud.
+                  </p>
+                  <p>
+                    The F1 cutoff balances precision and recall. The project
+                    used 2023 data for early stopping and cutoff selection, so
+                    these results may be optimistic.
+                  </p>
+                  <a
+                    href="https://github.com/mbaizhakyp/medicare-fraud-detection/blob/871725514db78b967498285eb187c2946183ed22/reports/metrics.json"
+                    >View evaluation report ↗</a
+                  >
+                </details>
+              </div>
+              <div class="review">
+                <div class="status">
+                  <span>Review queue</span><b>2023 · XGBoost</b>
+                </div>
+                <div class="distribution">
+                  <svg
+                    id="matrix"
+                    viewBox="0 0 300 300"
+                    role="img"
+                    aria-label="Review queue"
+                  ></svg>
+                  <div class="counts">
+                    <div><strong id="queued"></strong>For review</div>
+                    <div><strong id="precision"></strong>Precision</div>
+                    <div><strong id="recall"></strong>Recall</div>
+                  </div>
+                </div>
+                <div class="legend" role="group" aria-label="Inspect a result">
+                  <button aria-pressed="true">Matches</button>
+                  <button aria-pressed="false">Unmatched</button>
+                  <button aria-pressed="false">Missed</button>
+                </div>
+                <p id="explain" aria-live="polite"></p>
+              </div>
+            </div>
+            <div class="demo-foot">
+              <a href="#tracker">↑ Order Tracker</a
+              ><a href="#projects">All projects ↓</a>
+            </div>
+          </div>
+        </section>
+      </div>
+      <section id="about" class="section intro" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="section-kicker">About</p>
+          <h2 id="about-title">
+            Building practical software with sharp execution.
+          </h2>
+        </div>
+        <div class="section-body">
+          <p>
+            I am a computer science student focused on full-stack engineering,
+            backend systems, and applied data products. I like projects where
+            the interface, infrastructure, and domain logic all have to work
+            together.
+          </p>
+          <p>
+            My work leans toward clear architecture, readable code, and product
+            decisions that make the technical details easier for people to use.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <p class="section-kicker">Selected Work</p>
+          <h2 id="projects-title">
+            Projects shaped around real systems and data.
+          </h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div>
+              <p class="project-label">Distributed Backend</p>
+              <h3>Order Tracker</h3>
+              <p>
+                A real-time logistics backend that ingests orders, dispatches
+                nearby shoppers with Redis Geo, and protects order claiming with
+                PostgreSQL transactional locking.
+              </p>
+            </div>
+            <ul class="tag-list" aria-label="Technology stack">
+              <li>Go</li>
+              <li>Kafka</li>
+              <li>Redis</li>
+              <li>PostgreSQL</li>
+              <li>WebSockets</li>
+            </ul>
+            <div class="project-links">
+              <a href="#tracker">Try simulation</a>
+              <a
+                href="https://github.com/mbaizhakyp/order-tracker"
+                target="_blank"
+                rel="noreferrer"
+                >GitHub</a
+              >
+              <a
+                href="https://www.youtube.com/watch?v=dI_CtcXSh2s"
+                target="_blank"
+                rel="noreferrer"
+                >Demo Video</a
+              >
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div>
+              <p class="project-label">Machine Learning</p>
+              <h3>Medicare Fraud Detection</h3>
+              <p>
+                A fraud-risk analysis project using public CMS Medicare billing
+                data, OIG exclusion records, feature engineering, and XGBoost
+                with an interactive Streamlit investigation demo.
+              </p>
+            </div>
+            <ul class="tag-list" aria-label="Technology stack">
+              <li>Python</li>
+              <li>XGBoost</li>
+              <li>Streamlit</li>
+              <li>Pandas</li>
+              <li>CMS Data</li>
+            </ul>
+            <div class="project-links">
+              <a href="#medicare">Explore results</a>
+              <a
+                href="https://github.com/mbaizhakyp/medicare-fraud-detection"
+                target="_blank"
+                rel="noreferrer"
+                >GitHub</a
+              >
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section
+        class="section split-section"
+        id="skills"
+        aria-labelledby="skills-title"
+      >
+        <div class="section-heading">
+          <p class="section-kicker">Skills</p>
+          <h2 id="skills-title">A stack built for shipping useful products.</h2>
+        </div>
+        <div class="skill-groups">
+          <div class="skill-group">
+            <h3>Frontend</h3>
+            <p>React, Next.js, TypeScript, JavaScript, HTML, CSS</p>
+          </div>
+          <div class="skill-group">
+            <h3>Backend</h3>
+            <p>Go, Node.js, Express, REST APIs, Python, PostgreSQL</p>
+          </div>
+          <div class="skill-group">
+            <h3>Systems & Data</h3>
+            <p>Kafka, Redis, WebSockets, Docker, XGBoost, Streamlit</p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section resume-section"
+        id="resume"
+        aria-labelledby="resume-title"
+      >
+        <div class="section-heading">
+          <p class="section-kicker">Resume</p>
+          <h2 id="resume-title">
+            Experience, projects, and technical direction.
+          </h2>
+        </div>
+        <div class="resume-panel">
+          <p>
+            A concise snapshot for software engineering internships, project
+            collaborations, and technical opportunities.
+          </p>
+          <a class="button primary" href="/assets/Margulan_Baizhakyp_Resume.pdf"
+            >Open Resume</a
+          >
+        </div>
+      </section>
+
+      <section
+        class="section contact-section"
+        id="contact"
+        aria-labelledby="contact-title"
+      >
+        <div class="section-heading">
+          <p class="section-kicker">Contact</p>
+          <h2 id="contact-title">Let’s connect.</h2>
+        </div>
+        <div class="contact-links" aria-label="Contact links">
+          <a href="mailto:mbaizhakyp@gmail.com">Email</a>
+          <a
+            href="https://github.com/mbaizhakyp"
+            target="_blank"
+            rel="noreferrer"
+            >GitHub</a
+          >
+          <a
+            href="https://www.linkedin.com/in/mbaizhakyp"
+            target="_blank"
+            rel="noreferrer"
+            >LinkedIn</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span data-year></span> Margulan Baizhakyp</p>
+      <a href="/">Home</a>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,25 +1,11 @@
-# Margulan Baizhakyp Portfolio
+# Margulan Baizhakyp
 
-A minimal single-page portfolio for `mbaizhakyp.com`.
+Run `npm ci` and `npm run dev` with Node 22.14+ to preview locally. Use `npm run build` to type-check and produce the static site in `dist/`. Run `npm run preview` to inspect that build.
 
-## Edit Points
+The homepage in index.html uses src/home.ts and src/home.css for the draggable shortcuts, animated portrait, local navigation and contact links. Seven 320 × 320 transparent Memoji PNGs in public/memoji drive the portrait. The two upward glances have identical source pixels, so CSS mirrors the second. Hover, drag or leave the desktop to trigger reactions. Tap the face or press Enter to cycle through all seven. Reduced motion disables tilt, floating and fades. The two project shortcuts open workspace.html#tracker and workspace.html#medicare. The Workspace shortcut opens the full scroll sequence in workspace.html. Both HTML files are Vite build entries. The résumé lives in public/assets. The interactive desktop in src/workspace.ts uses Three.js and a GLSL screen shader. Drag or use arrow keys to rotate. Click the computer or press Enter to change the display. The circular arrow restores the initial angle.
 
-- Update contact links in `index.html` near the `contact-links` section.
-- Replace project placeholders in the `project-grid` section.
-- Replace or update the resume PDF at `assets/Margulan_Baizhakyp_Resume.pdf`.
-- Replace the hero image at `assets/academic-desk.png` if you want a different visual direction.
+The scene loads separately. Browsers without WebGL show public/workspace.webp. Reduced motion disables smooth scrolling, entrance animation, parallax and blinking. Vercel Analytics initializes in production.
 
-## Preview Locally
+Scrolling aligns the orthographic camera with the CRT and reveals the dispatch map. The simulator in src/tracker.ts replays a fictional order locally using the event names, 15 km radius and claim logic in github.com/mbaizhakyp/order-tracker. No request goes to the order service. Choose the first shopper, play through the five stages or select a step to inspect it. The simulator remains available without WebGL.
 
-Open `index.html` directly in a browser, or run:
-
-```sh
-python3 -m http.server 4173
-```
-
-Then visit `http://localhost:4173`.
-
-## Deployment
-
-This site is plain HTML, CSS, and JavaScript, so it can be deployed to Vercel,
-Netlify, Cloudflare Pages, GitHub Pages, or any static hosting provider.
+The Medicare visualization uses a snapshot of [reports/metrics.json](https://github.com/mbaizhakyp/medicare-fraud-detection/blob/871725514db78b967498285eb187c2946183ed22/reports/metrics.json) in src/metrics.json. The 2023 evaluation has 20 OIG matches. Recall times support gives two matches at the selected cutoff. Dividing that count by precision gives 17 flagged providers. Precision at 100 gives two matches in the top 100. The dot matrix groups aggregate outcomes and does not encode individual scores or ranks. The training script uses 2023 for early stopping and cutoff selection. Exclusion is a proxy label, not a finding of fraud.

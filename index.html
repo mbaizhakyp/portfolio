@@ -2,192 +2,246 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta
       name="description"
-      content="Margulan Baizhakyp builds full-stack systems, real-time backends, and data-driven software."
+      content="Margulan Baizhakyp, software engineer. Explore a 3D workspace, real-time dispatch simulation and Medicare data visualization."
     />
-    <title>Margulan Baizhakyp | Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
+    <title>Margulan Baizhakyp — Software Engineer</title>
+    <link rel="icon" href="/memoji/smile.png" />
+    <link rel="stylesheet" href="/src/home.css" />
   </head>
   <body>
-    <header class="site-header" data-header>
-      <a class="brand" href="#top" aria-label="Margulan Baizhakyp home">MB</a>
-      <nav class="site-nav" aria-label="Primary navigation">
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#resume">Resume</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </header>
-
-    <main id="top">
-      <section class="hero" aria-labelledby="hero-title">
-        <img
-          class="hero-image"
-          src="assets/academic-desk.png"
-          alt="A quiet academic desk with papers, a notebook, and a laptop."
-        />
-        <div class="hero-overlay"></div>
-        <div class="hero-content">
-          <p class="eyebrow">Full-stack systems builder</p>
-          <h1 id="hero-title">Margulan Baizhakyp</h1>
-          <p class="hero-copy">
-            I design and build software with a product mindset: real-time backends,
-            data tools, and web experiences that turn complex workflows into clear,
-            usable systems.
-          </p>
-          <div class="hero-actions" aria-label="Important links">
-            <a class="button primary" href="#projects">Explore Work</a>
-            <a class="button secondary" href="assets/Margulan_Baizhakyp_Resume.pdf">Resume</a>
+    <div id="desktop">
+      <div class="sky"></div>
+      <canvas id="trail" aria-hidden="true"></canvas>
+      <header>
+        <nav aria-label="Main">
+          <a class="mark" aria-label="Margulan Baizhakyp" href="#home"
+            ><b>m.b</b></a
+          >
+          <a href="#home"><small>1</small>Home</a
+          ><a href="#about"><small>2</small>About</a
+          ><a href="#work"><small>3</small>Work</a
+          ><a href="#contact"><small>4</small>Contact</a>
+        </nav>
+        <div class="tools">
+          <time title="Central time"></time
+          ><span class="status">Software engineer</span
+          ><a class="black" href="mailto:mbaizhakyp@gmail.com"
+            >Email me <i data-lucide="square-arrow-out-up-right"></i
+          ></a>
+        </div>
+      </header>
+      <main>
+        <section id="home">
+          <div class="portrait">
+            <span class="bubble" aria-live="polite">Hey there!</span>
+            <button
+              class="head"
+              aria-label="Change Margulan’s Memoji expression"
+            >
+              <img
+                src="/memoji/smile.png"
+                alt="Margulan’s smiling Memoji"
+                draggable="false"
+              />
+            </button>
+            <h1>
+              Hi, I’m Margulan Baizhakyp.<br />I build software for real-time
+              systems and data.
+            </h1>
           </div>
-          <dl class="signal-strip" aria-label="Portfolio highlights">
-            <div>
-              <dt>Focus</dt>
-              <dd>Full-stack engineering</dd>
-            </div>
-            <div>
-              <dt>Recent work</dt>
-              <dd>Logistics, ML, data</dd>
-            </div>
-            <div>
-              <dt>Stack</dt>
-              <dd>Go, Python, React</dd>
-            </div>
-          </dl>
-        </div>
-      </section>
-
-      <section class="section intro" aria-labelledby="about-title">
-        <div class="section-heading">
-          <p class="section-kicker">About</p>
-          <h2 id="about-title">Building practical software with sharp execution.</h2>
-        </div>
-        <div class="section-body">
-          <p>
-            I am a computer science student focused on full-stack engineering,
-            backend systems, and applied data products. I like projects where the
-            interface, infrastructure, and domain logic all have to work together.
-          </p>
-          <p>
-            My work leans toward clear architecture, readable code, and product
-            decisions that make the technical details easier for people to use.
-          </p>
-        </div>
-      </section>
-
-      <section class="section" id="projects" aria-labelledby="projects-title">
-        <div class="section-heading">
-          <p class="section-kicker">Selected Work</p>
-          <h2 id="projects-title">Projects shaped around real systems and data.</h2>
-        </div>
-        <div class="project-grid">
-          <article class="project-card">
-            <div>
-              <p class="project-label">Distributed Backend</p>
-              <h3>Order Tracker</h3>
-              <p>
-                A real-time logistics backend that ingests orders, dispatches nearby
-                shoppers with Redis Geo, and protects order claiming with PostgreSQL
-                transactional locking.
-              </p>
-            </div>
-            <ul class="tag-list" aria-label="Technology stack">
-              <li>Go</li>
-              <li>Kafka</li>
-              <li>Redis</li>
-              <li>PostgreSQL</li>
-              <li>WebSockets</li>
-            </ul>
-            <div class="project-links">
-              <a href="https://github.com/mbaizhakyp/order-tracker" target="_blank" rel="noreferrer">GitHub</a>
-              <a href="https://www.youtube.com/watch?v=dI_CtcXSh2s" target="_blank" rel="noreferrer">Demo Video</a>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div>
-              <p class="project-label">Machine Learning</p>
-              <h3>Medicare Fraud Detection</h3>
-              <p>
-                A fraud-risk analysis project using public CMS Medicare billing data,
-                OIG exclusion records, feature engineering, and XGBoost with an
-                interactive Streamlit investigation demo.
-              </p>
-            </div>
-            <ul class="tag-list" aria-label="Technology stack">
-              <li>Python</li>
-              <li>XGBoost</li>
-              <li>Streamlit</li>
-              <li>Pandas</li>
-              <li>CMS Data</li>
-            </ul>
-            <div class="project-links">
-              <a href="https://github.com/mbaizhakyp/medicare-fraud-detection" target="_blank" rel="noreferrer">GitHub</a>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section split-section" id="skills" aria-labelledby="skills-title">
-        <div class="section-heading">
-          <p class="section-kicker">Skills</p>
-          <h2 id="skills-title">A stack built for shipping useful products.</h2>
-        </div>
-        <div class="skill-groups">
-          <div class="skill-group">
-            <h3>Frontend</h3>
-            <p>React, Next.js, TypeScript, JavaScript, HTML, CSS</p>
+          <div class="files" aria-label="Shortcuts">
+            <a
+              href="/workspace.html#tracker"
+              data-tip="Try the dispatch simulator"
+              ><b class="box"><i data-lucide="package"></i></b>Order Tracker</a
+            >
+            <a
+              href="/workspace.html#medicare"
+              data-tip="Explore the model results"
+              ><b class="health"><i data-lucide="activity"></i></b>Medicare
+              ML</a
+            >
+            <a href="/workspace.html" data-tip="Spin the 3D computer"
+              ><b class="mac"><img src="/workspace.webp" alt="" /></b
+              >Workspace</a
+            >
+            <a
+              href="/assets/Margulan_Baizhakyp_Resume.pdf"
+              data-tip="Read my résumé"
+              ><b class="pdf"><i data-lucide="file-text"></i></b>Résumé</a
+            >
+            <a href="https://github.com/mbaizhakyp" data-tip="Browse my code"
+              ><b class="git"
+                ><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11 11 0 0 1 6 0C17.5 4.8 18.5 5 18.5 5c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.5-2.8 5.5-5.4 5.8.5.4.8 1.1.8 2.2v3.4c0 .3.2.7.8.6A11.7 11.7 0 0 0 12 .6Z"
+                  /></svg></b
+              >GitHub</a
+            >
+            <a href="#contact" data-tip="Let’s talk"
+              ><b class="mail"><i data-lucide="mail"></i></b>Inbox</a
+            >
           </div>
-          <div class="skill-group">
-            <h3>Backend</h3>
-            <p>Go, Node.js, Express, REST APIs, Python, PostgreSQL</p>
+        </section>
+        <section id="about" hidden>
+          <img class="mini" src="/memoji/wink.png" alt="" />
+          <h2>
+            I’m Margulan, a computer science student and software engineer. I
+            build real-time backends and data tools, then design interfaces that
+            show how they work.
+          </h2>
+          <div class="links">
+            <a class="black" href="#work">See my work ↗</a
+            ><a href="/assets/Margulan_Baizhakyp_Resume.pdf">Résumé ↗</a>
           </div>
-          <div class="skill-group">
-            <h3>Systems & Data</h3>
-            <p>Kafka, Redis, WebSockets, Docker, XGBoost, Streamlit</p>
+        </section>
+        <section id="work" hidden>
+          <h2>Selected work</h2>
+          <div class="gallery">
+            <a href="/workspace.html#tracker"
+              ><img src="/order-tracker.webp" alt="" /><strong
+                >Order Tracker ↗</strong
+              >Go, Kafka, Redis and PostgreSQL</a
+            >
+            <a href="/workspace.html#medicare"
+              ><img src="/medicare.webp" alt="" /><strong
+                >Medicare Fraud Detection ↗</strong
+              >Python, XGBoost and Streamlit</a
+            >
+            <a href="/workspace.html"
+              ><img src="/workspace.webp" alt="" /><strong
+                >Interactive Workspace ↗</strong
+              >Three.js, TypeScript and GLSL</a
+            >
           </div>
+        </section>
+        <section id="contact" hidden>
+          <div class="chat">
+            <img src="/memoji/thumbs-up.png" alt="" /><strong
+              >Margulan Baizhakyp</strong
+            >
+            <p>Hey! Thanks for stopping by.</p>
+            <p>Have a project or an opportunity in mind? Send me a note.</p>
+            <a href="mailto:mbaizhakyp@gmail.com">mbaizhakyp@gmail.com ↗</a>
+            <button id="copy">Copy email address</button>
+          </div>
+        </section>
+      </main>
+      <footer>
+        <span>© <span id="year"></span> Margulan Baizhakyp</span>
+        <div class="dock" role="navigation" aria-label="Contact shortcuts">
+          <a
+            href="https://www.linkedin.com/in/mbaizhakyp"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+          >
+            <b class="network"
+              ><svg viewBox="0 0 32 32" fill="currentColor">
+                <circle cx="5" cy="5" r="3.2" />
+                <path
+                  d="M2.2 10.4h5.6V30H2.2zM12 10.4h5.4V13c1.1-2 3.3-3.1 6-3.1 5.7 0 7 3.8 7 9V30h-5.7V19.9c0-2.5-.3-5-3.4-5-3.2 0-3.7 2.4-3.7 5V30H12z"
+                /></svg></b
+          ></a>
+          <a
+            href="https://github.com/mbaizhakyp"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+            ><b class="code"
+              ><svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11 11 0 0 1 6 0C17.5 4.8 18.5 5 18.5 5c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.5-2.8 5.5-5.4 5.8.5.4.8 1.1.8 2.2v3.4c0 .3.2.7.8.6A11.7 11.7 0 0 0 12 .6Z"
+                /></svg></b
+          ></a>
+          <a
+            href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mbaizhakyp@gmail.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Gmail"
+          >
+            <b class="gmail"
+              ><svg viewBox="0 0 44 34">
+                <path fill="#4285f4" d="M0 8v23q0 3 3 3h7V15Z" />
+                <path fill="#34a853" d="M44 8v23q0 3-3 3h-7V15Z" />
+                <path fill="#ea4335" d="M10 4l12 9L34 4v12l-12 9-12-9Z" />
+                <path fill="#c5221f" d="M0 8V5q0-8 7-3.2L10 4v12Z" />
+                <path fill="#fbbc04" d="M44 8V5q0-8-7-3.2L34 4v12Z" /></svg></b
+          ></a>
+          <a href="#contact" aria-label="Contacts"
+            ><b class="book"
+              ><svg viewBox="0 0 64 64">
+                <rect
+                  x="46"
+                  y="4"
+                  width="17"
+                  height="56"
+                  rx="6"
+                  fill="#54c775"
+                />
+                <path fill="#368fff" d="M46 34h17v15H46z" />
+                <path fill="#ffcc40" d="M46 17h17v17H46z" />
+                <path fill="#fa674e" d="M46 4h11q6 0 6 7v8H46z" />
+                <rect
+                  x="1"
+                  y="2"
+                  width="53"
+                  height="60"
+                  rx="12"
+                  fill="#c6b69f"
+                />
+                <path d="M8 5v54" stroke="#8e776655" stroke-width="2" />
+                <circle cx="29" cy="25" r="9" fill="#796858" />
+                <path
+                  fill="#796858"
+                  d="M13 48c0-16 32-16 32 0q0 3-16 3t-16-3"
+                /></svg></b
+          ></a>
+          <span aria-hidden="true"></span>
+          <a
+            href="/assets/Margulan_Baizhakyp_Resume.pdf"
+            target="_blank"
+            rel="noopener"
+            aria-label="Résumé"
+            ><b class="document"
+              ><svg viewBox="0 0 48 56">
+                <path
+                  d="M6 1h23l13 13v37q0 4-4 4H6q-4 0-4-4V5q0-4 4-4"
+                  fill="#fff"
+                />
+                <path d="M29 1v10q0 3 3 3h10" fill="#bed6f0" />
+                <path
+                  d="M10 23h24m-24 6h24m-24 6h16"
+                  stroke="#8aa3bf"
+                  stroke-width="2.6"
+                />
+                <rect
+                  x="14"
+                  y="38"
+                  width="33"
+                  height="16"
+                  rx="4"
+                  fill="#eb4042"
+                />
+                <text
+                  x="30.5"
+                  y="50"
+                  text-anchor="middle"
+                  fill="white"
+                  font-size="11"
+                  font-weight="700"
+                >
+                  PDF
+                </text>
+              </svg></b
+            ></a
+          >
         </div>
-      </section>
-
-      <section class="section resume-section" id="resume" aria-labelledby="resume-title">
-        <div class="section-heading">
-          <p class="section-kicker">Resume</p>
-          <h2 id="resume-title">Experience, projects, and technical direction.</h2>
-        </div>
-        <div class="resume-panel">
-          <p>
-            A concise snapshot for software engineering internships, project
-            collaborations, and technical opportunities.
-          </p>
-          <a class="button primary" href="assets/Margulan_Baizhakyp_Resume.pdf">Open Resume</a>
-        </div>
-      </section>
-
-      <section class="section contact-section" id="contact" aria-labelledby="contact-title">
-        <div class="section-heading">
-          <p class="section-kicker">Contact</p>
-          <h2 id="contact-title">Let’s connect.</h2>
-        </div>
-        <div class="contact-links" aria-label="Contact links">
-          <a href="mailto:mbaizhakyp@gmail.com">Email</a>
-          <a href="https://github.com/mbaizhakyp" target="_blank" rel="noreferrer">GitHub</a>
-          <a href="https://www.linkedin.com/in/mbaizhakyp" target="_blank" rel="noreferrer">LinkedIn</a>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <p>© <span data-year></span> Margulan Baizhakyp</p>
-      <a href="#top">Back to top</a>
-    </footer>
-
-    <script src="script.js"></script>
+      </footer>
+    </div>
+    <script type="module" src="/src/home.ts"></script>
   </body>
 </html>
