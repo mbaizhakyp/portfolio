@@ -350,8 +350,8 @@ h1 {
 .pdf {
   background: linear-gradient(155deg, #ff6682, #e52046);
 }
-.git {
-  background: #1b1b20;
+.rush {
+  background: linear-gradient(150deg, #aa65ff, #6022cc);
 }
 .mail {
   background: linear-gradient(160deg, #0d86ff, #57ccff);
@@ -372,7 +372,7 @@ h2 {
 }
 .gallery {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 14px;
   max-width: 1500px;
   width: 100%;
@@ -441,6 +441,11 @@ h2 {
 .chat button {
   margin-top: 20px;
   color: #3967a2;
+}
+@media (max-width: 1100px) {
+  .gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 @media (max-width: 920px) {
   .tools .status {
