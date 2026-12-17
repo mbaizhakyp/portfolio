@@ -1,3 +1,4 @@
+import "./trailer";
 import "./tracker";
 import { initMedicare } from "./medicare";
 import {

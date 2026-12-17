@@ -377,7 +377,7 @@ h2 {
   max-width: 1500px;
   width: 100%;
 }
-.gallery a {
+.gallery > * {
   display: grid;
   gap: 5px;
   padding: 12px 12px 21px;
@@ -386,8 +386,15 @@ h2 {
   transition: transform 0.3s;
   color: #556581;
 }
-.gallery a:hover {
+.gallery > *:hover {
   transform: translateY(-6px);
+}
+.gallery article a {
+  display: grid;
+  gap: 5px;
+}
+.gallery article a:hover strong {
+  text-decoration: underline;
 }
 .gallery img {
   width: 100%;
@@ -396,7 +403,7 @@ h2 {
   border-radius: 10px;
   background: #eaf1ff;
 }
-.gallery a:last-child img {
+.gallery > a:last-child img {
   object-fit: contain;
   padding: 12px;
 }

@@ -1,3 +1,4 @@
+import "./trailer";
 import {
   createIcons,
   Gamepad2,

@@ -1,0 +1,87 @@
+button.rush-preview {
+  position: relative;
+  width: 100%;
+  display: block;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  align-self: center;
+}
+.rush-preview img {
+  display: block;
+}
+.rush-preview span {
+  position: absolute;
+  left: 50%;
+  bottom: 9%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+  padding: 9px 14px;
+  border-radius: 24px;
+  color: white;
+  background: #11141be6;
+  border: 1px solid #ffffff61;
+  font:
+    600 13px/1.2 system-ui,
+    sans-serif;
+}
+.rush-preview span::before {
+  content: "";
+  border: 6px solid transparent;
+  border-right: none;
+  border-left: 10px solid currentColor;
+}
+.rush-preview:is(:hover, :focus-visible) span {
+  background: white;
+  color: #11141b;
+}
+.rush-player {
+  border: none;
+  border-radius: 16px;
+  padding: 0;
+  background: #101116;
+  color: white;
+  width: min(94vw, 1080px, calc((94dvh - 58px) * 16 / 9));
+}
+.rush-player.rush-vertical {
+  width: min(94vw, calc((94dvh - 58px) * 9 / 16));
+}
+.rush-player::backdrop {
+  background: #080911cf;
+}
+.rush-player video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16/9;
+}
+.rush-player.rush-vertical video {
+  aspect-ratio: 9/16;
+}
+.rush-player div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  height: 58px;
+}
+.rush-player button,
+.rush-player a {
+  color: white;
+  background: none;
+  padding: 10px 0;
+  border: 0;
+  font:
+    600 14px system-ui,
+    sans-serif;
+  cursor: pointer;
+}
+.rush-player :is(a, button):hover {
+  text-decoration: underline;
+}
+html:has(.rush-player[open]) {
+  overflow: hidden;
+}
