@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="sunset" x2=".3" y2="1">
+      <stop stop-color="#ffb52c"/><stop offset="1" stop-color="#fa4814"/>
+    </linearGradient>
+    <linearGradient id="cardboard" x2=".2" y2="1">
+      <stop stop-color="#ffd47b"/><stop offset="1" stop-color="#ffac46"/>
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" fill="url(#sunset)"/>
+  <ellipse cx="49" cy="85" rx="39" ry="7" fill="#a52d09" opacity=".38"/>
+  <g stroke="#71310f" stroke-linejoin="round">
+    <path fill="url(#cardboard)" stroke-width="4" d="M10 34L44 18L79 34V72L45 89L10 72Z"/>
+    <path fill="#ce6724" stroke-width="3" d="M45 51L79 34V72L45 89Z"/>
+    <path fill="#ffebac" stroke-width="3" d="M10 34L44 18L79 34L45 51Z"/>
+  </g>
+  <path fill="#fffaf0" d="M22 41L56 25L66 29L32 46V60L27 55L22 56Z"/>
+  <path stroke="#71310f" stroke-width="4" stroke-linecap="round" d="M18 66L30 72"/>
+  <path fill="#192846" stroke="#fff" stroke-width="4" stroke-linejoin="round" d="M74 59C68 52 55 39 55 28A19 19 0 0 1 93 28C93 39 80 52 74 59Z"/>
+  <circle cx="74" cy="28" r="7.5" fill="white"/>
+</svg>

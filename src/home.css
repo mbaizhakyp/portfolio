@@ -347,12 +347,6 @@ h1 {
   height: 59%;
   stroke-width: 1.8;
 }
-.box {
-  background: linear-gradient(140deg, #ff9623, #ff5614);
-}
-.health {
-  background: linear-gradient(140deg, #6172ff, #2633e4);
-}
 .mac {
   background: white;
 }

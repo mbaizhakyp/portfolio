@@ -1,15 +1,8 @@
 import "./trailer";
-import {
-  createIcons,
-  Package,
-  Activity,
-  Mail,
-  FileText,
-  SquareArrowOutUpRight,
-} from "lucide";
+import { createIcons, Mail, FileText, SquareArrowOutUpRight } from "lucide";
 import { inject } from "@vercel/analytics";
 createIcons({
-  icons: { Package, Activity, Mail, FileText, SquareArrowOutUpRight },
+  icons: { Mail, FileText, SquareArrowOutUpRight },
 });
 if (import.meta.env.PROD) inject();
 const get = <T extends HTMLElement = HTMLElement>(selector: string) =>
