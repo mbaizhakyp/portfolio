@@ -370,18 +370,22 @@ h2 {
   line-height: 1.09;
   letter-spacing: -0.045em;
 }
-#about,
-#work {
+#about {
   gap: 5vh;
+}
+#work {
+  gap: clamp(16px, 2.4vh, 32px);
+  padding-block: 14px;
 }
 .gallery {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 14px;
-  max-width: 1500px;
+  max-width: clamp(1060px, 148vh, 1340px);
   width: 100%;
 }
 .gallery > * {
+  align-content: start;
   display: grid;
   gap: 5px;
   padding: 12px 12px 21px;
@@ -402,7 +406,7 @@ h2 {
 }
 .gallery img {
   width: 100%;
-  aspect-ratio: 1.5;
+  aspect-ratio: 16/9;
   object-fit: cover;
   border-radius: 10px;
   background: #eaf1ff;

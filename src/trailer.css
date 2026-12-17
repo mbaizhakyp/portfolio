@@ -85,3 +85,27 @@ button.rush-preview {
 html:has(.rush-player[open]) {
   overflow: hidden;
 }
+.beer-link {
+  width: 100%;
+}
+.beer-screens {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3%;
+  background: radial-gradient(ellipse at bottom, #71451b, #191716);
+  border-radius: 10px;
+  width: 100%;
+  aspect-ratio: 16/9;
+  overflow: hidden;
+}
+.beer-screens img:nth-child(n) {
+  width: 23%;
+  aspect-ratio: auto;
+  border-radius: 8% / 4%;
+  box-shadow: 0 0 0 1px #ffffff44;
+  transform: translateY(12%);
+}
+.beer-screens img:nth-child(2) {
+  transform: none;
+}
