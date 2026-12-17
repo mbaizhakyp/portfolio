@@ -342,17 +342,6 @@ h1 {
   left: 29%;
   top: 84%;
 }
-.noah {
-  background: linear-gradient(145deg, #22c8cf, #006d83);
-}
-.files .warroom {
-  background: linear-gradient(145deg, #453f3a, #141616);
-  color: #ff9860;
-}
-.files .beerchat {
-  background: linear-gradient(145deg, #ffcb58, #f29818);
-  color: #36220c;
-}
 .files svg {
   width: 59%;
   height: 59%;
@@ -376,7 +365,7 @@ h1 {
 .rush {
   background: #101628;
 }
-.rush img {
+.files b:not(.mac) img {
   width: 100%;
   border-radius: inherit;
 }

@@ -1,7 +1,6 @@
 import "./trailer";
 import {
   createIcons,
-  Waves, PanelsTopLeft, MessagesSquare,
   Package,
   Activity,
   Mail,
@@ -10,7 +9,7 @@ import {
 } from "lucide";
 import { inject } from "@vercel/analytics";
 createIcons({
-  icons: { Waves, PanelsTopLeft, MessagesSquare, Package, Activity, Mail, FileText, SquareArrowOutUpRight },
+  icons: { Package, Activity, Mail, FileText, SquareArrowOutUpRight },
 });
 if (import.meta.env.PROD) inject();
 const get = <T extends HTMLElement = HTMLElement>(selector: string) =>
