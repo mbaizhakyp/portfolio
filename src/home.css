@@ -351,7 +351,11 @@ h1 {
   background: linear-gradient(155deg, #ff6682, #e52046);
 }
 .rush {
-  background: linear-gradient(150deg, #aa65ff, #6022cc);
+  background: #101628;
+}
+.rush img {
+  width: 100%;
+  border-radius: inherit;
 }
 .mail {
   background: linear-gradient(160deg, #0d86ff, #57ccff);
