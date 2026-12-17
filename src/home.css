@@ -307,28 +307,51 @@ h1 {
   box-shadow: 0 12px 20px #24456825;
 }
 .files a:nth-child(1) {
-  left: 14%;
-  top: 22%;
+  left: 10%;
+  top: 20%;
 }
 .files a:nth-child(2) {
   left: 74%;
   top: 16%;
 }
 .files a:nth-child(3) {
-  left: 24%;
-  top: 56%;
+  left: 20%;
+  top: 51%;
 }
 .files a:nth-child(4) {
   left: 90%;
-  top: 43%;
+  top: 41%;
 }
 .files a:nth-child(5) {
-  left: 9%;
-  top: 85%;
+  left: 10%;
+  top: 83%;
 }
 .files a:nth-child(6) {
-  left: 80%;
-  top: 82%;
+  left: 87%;
+  top: 84%;
+}
+.files a:nth-child(7) {
+  left: 30%;
+  top: 17%;
+}
+.files a:nth-child(8) {
+  left: 73%;
+  top: 56%;
+}
+.files a:nth-child(9) {
+  left: 29%;
+  top: 84%;
+}
+.noah {
+  background: linear-gradient(145deg, #22c8cf, #006d83);
+}
+.files .warroom {
+  background: linear-gradient(145deg, #453f3a, #141616);
+  color: #ff9860;
+}
+.files .beerchat {
+  background: linear-gradient(145deg, #ffcb58, #f29818);
+  color: #36220c;
 }
 .files svg {
   width: 59%;
@@ -458,6 +481,7 @@ h2 {
   color: #3967a2;
 }
 @media (max-width: 1100px) {
+  .files a:nth-child(9) { left: 24%; }
   .gallery {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -466,12 +490,12 @@ h2 {
   .tools .status {
     display: none;
   }
-  .files a:nth-child(3) {
-    left: 16%;
-  }
-  .files a:nth-child(6) {
-    left: 85%;
-  }
+  .files a { font-size: 13px; }
+  .files a:nth-child(9) { left: 20%; }
+  .files a:nth-child(8) { left: 77%; }
+  .files a:nth-child(4) { left: 92%; }
+  .files a:nth-child(3) { left: 16%; }
+  .files a:nth-child(5) { left: 7%; }
 }
 @media (max-width: 740px) {
   body {
@@ -518,28 +542,40 @@ h2 {
     width: clamp(40px, 11vw, 54px);
   }
   .files a:nth-child(1) {
-    left: 17%;
-    top: 12%;
+    left: 14%;
+    top: 88%;
   }
   .files a:nth-child(2) {
-    left: 82%;
-    top: 14%;
+    left: 40%;
+    top: 88%;
   }
   .files a:nth-child(3) {
-    left: 13%;
-    top: 46%;
+    left: 14%;
+    top: 45%;
   }
   .files a:nth-child(4) {
-    left: 88%;
-    top: 48%;
+    left: 87%;
+    top: 45%;
   }
   .files a:nth-child(5) {
-    left: 21%;
-    top: 86%;
+    left: 65%;
+    top: 88%;
   }
   .files a:nth-child(6) {
-    left: 80%;
-    top: 85%;
+    left: 87%;
+    top: 88%;
+  }
+  .files a:nth-child(7) {
+    left: 18%;
+    top: 11%;
+  }
+  .files a:nth-child(8) {
+    left: 50%;
+    top: 11%;
+  }
+  .files a:nth-child(9) {
+    left: 82%;
+    top: 11%;
   }
   .head {
     width: min(49vw, 27vh);
@@ -603,10 +639,8 @@ h2 {
   .portrait {
     gap: 8px;
   }
-  .files a:nth-child(5),
-  .files a:nth-child(6) {
-    top: 89%;
-  }
+  .files a { font-size: 11px; gap: 5px; }
+  .files b { width: 38px; }
 }
 
 footer {
