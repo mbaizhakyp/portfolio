@@ -28,7 +28,11 @@ tick();
 setInterval(tick, 15000);
 function route() {
   let page = location.hash.slice(1);
-  if (["tracker", "medicare", "resume", "skills"].includes(page)) {
+  if (page === "tracker") {
+    location.replace(get<HTMLAnchorElement>("#order-app").href);
+    return;
+  }
+  if (["medicare", "resume", "skills"].includes(page)) {
     location.replace("/workspace.html#" + page);
     return;
   }

@@ -345,6 +345,16 @@ h3 {
   gap: 28px;
   align-items: center;
 }
+.medicare-cover,
+#order-tracker .rush-preview {
+  width: 100%;
+  margin-bottom: 20px;
+}
+.medicare-cover img {
+  object-fit: cover;
+}
+.medicare-cover img,
+#order-tracker .rush-preview img,
 .rush-card img {
   width: 100%;
   aspect-ratio: 16 / 9;

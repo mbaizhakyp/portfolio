@@ -93,8 +93,11 @@
                 <i data-lucide="package"></i> Featured project &nbsp; / &nbsp;
                 01
               </p>
-              <a href="https://github.com/mbaizhakyp/order-tracker"
-                >Source code <i data-lucide="arrow-up-right"></i
+              <a
+                href="https://order-tracker-mb.harsh-socialm.chatgpt.site/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Open app <i data-lucide="arrow-up-right"></i
               ></a>
             </div>
             <div class="demo-grid">
@@ -390,41 +393,58 @@
               </div>
             </div>
           </article>
-          <article class="project-card">
+          <article class="project-card" id="order-tracker">
+            <button
+              class="rush-preview"
+              data-demo="/order-tracker-demo.mp4"
+              data-action="Open Order Tracker"
+              aria-label="Watch Order Tracker demo"
+              aria-haspopup="dialog"
+            >
+              <img src="/order-tracker-cover.webp" alt="" loading="lazy" />
+              <span>Watch demo · 0:33</span>
+            </button>
             <div>
-              <p class="project-label">Distributed Backend</p>
+              <p class="project-label">Real-time logistics</p>
               <h3>Order Tracker</h3>
               <p>
-                A real-time logistics backend that ingests orders, dispatches
-                nearby shoppers with Redis Geo, and protects order claiming with
-                PostgreSQL transactional locking.
+                Place a grocery order, switch to the courier view, and follow it
+                through drop-off. This React demo simulates dispatch and GPS and
+                saves history in your browser. The original Go backend uses
+                Redis to find nearby couriers and PostgreSQL to prevent double
+                claims.
               </p>
             </div>
             <ul class="tag-list" aria-label="Technology stack">
+              <li>React</li>
               <li>Go</li>
               <li>Kafka</li>
               <li>Redis</li>
               <li>PostgreSQL</li>
-              <li>WebSockets</li>
             </ul>
             <div class="project-links">
-              <a href="#tracker">Try simulation</a>
+              <a
+                href="https://order-tracker-mb.harsh-socialm.chatgpt.site/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Open Order Tracker ↗</a
+              >
               <a
                 href="https://github.com/mbaizhakyp/order-tracker"
                 target="_blank"
                 rel="noreferrer"
                 >GitHub</a
               >
-              <a
-                href="https://www.youtube.com/watch?v=dI_CtcXSh2s"
-                target="_blank"
-                rel="noreferrer"
-                >Demo Video</a
-              >
             </div>
           </article>
 
           <article class="project-card">
+            <a
+              class="medicare-cover"
+              href="#medicare"
+              aria-label="Explore Medicare Fraud Detection"
+              ><img src="/medicare.webp" loading="lazy" alt=""
+            /></a>
             <div>
               <p class="project-label">Machine Learning</p>
               <h3>Medicare Fraud Detection</h3>
